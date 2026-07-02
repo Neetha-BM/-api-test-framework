@@ -1,0 +1,46 @@
+{
+  "valid_booking": {
+    "firstname": "Jane",
+    "lastname": "Doe",
+    "totalprice": 150,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2026-07-01",
+      "checkout": "2026-07-10"
+    },
+    "additionalneeds": "Breakfast"
+  },
+  "updated_booking": {
+    "firstname": "Jane",
+    "lastname": "Smith",
+    "totalprice": 200,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2026-08-01",
+      "checkout": "2026-08-15"
+    },
+    "additionalneeds": "Lunch"
+  },
+  "partial_update": {
+    "firstname": "Updated",
+    "totalprice": 999
+  },
+  "invalid_bookings": [
+    {
+      "description": "missing firstname",
+      "payload": {
+        "lastname": "Doe",
+        "totalprice": 100,
+        "depositpaid": true,
+        "bookingdates": {
+          "checkin": "2026-07-01",
+          "checkout": "2026-07-10"
+        }
+      }
+    },
+    {
+      "description": "empty payload",
+      "payload": {}
+    }
+  ]
+}
